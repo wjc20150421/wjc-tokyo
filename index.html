@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WJC株式会社 | 板橋区の水漏れ・水道修理・リフォーム</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans JP', sans-serif; scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 50, 100, 0.6), rgba(0, 50, 100, 0.6)), 
+                        url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="text-gray-800 bg-gray-50">
+
+    <!-- Header -->
+    <header class="fixed w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-bold text-blue-700 tracking-tighter">WJC</span>
+                <span class="hidden md:inline text-sm text-gray-500 border-l pl-2">WJC株式会社</span>
+            </div>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#about" class="hover:text-blue-600">私たちについて</a>
+                <a href="#services" class="hover:text-blue-600">事業内容</a>
+                <a href="#case" class="hover:text-blue-600">施工事例</a>
+                <a href="#contact" class="hover:text-blue-600">お問い合わせ</a>
+            </nav>
+            <div class="flex space-x-2">
+                <button onclick="changeLang('jp')" class="text-xs bg-blue-100 px-2 py-1 rounded hover:bg-blue-200">JP</button>
+                <button onclick="changeLang('cn')" class="text-xs bg-gray-100 px-2 py-1 rounded hover:bg-gray-200">CN</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg h-screen flex items-center justify-center pt-16">
+        <div class="text-center text-white px-4">
+            <h1 id="hero-title" class="text-3xl md:text-5xl font-bold mb-4 drop-shadow-lg">
+                板橋の暮らしに、安心と信頼の彩りを。<br>水回りのスペシャリスト WJC。
+            </h1>
+            <p id="hero-sub" class="text-lg md:text-xl mb-8 opacity-90">板橋区南町から、迅速・丁寧に駆けつけます。</p>
+            <a href="tel:05088953806" class="inline-block bg-orange-500 hover:bg-orange-600 text-white text-xl font-bold py-4 px-8 rounded-full shadow-xl transition transform hover:scale-105">
+                📞 050-8895-3806
+            </a>
+            <p id="hero-time" class="mt-4 text-sm">受付時間：平日 09:00 - 18:00</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 id="about-h2" class="text-3xl font-bold mb-10 text-blue-900 border-b-2 border-blue-100 pb-4 inline-block">私たちについて / 关于我们</h2>
+                <div class="grid md:grid-cols-2 gap-10 text-left items-center">
+                    <div>
+                        <p id="about-text" class="text-gray-700 leading-relaxed text-lg mb-6 italic">
+                            「私たちは、熟練の技術と地域密着のスピード対応で、水回りのトラブルから理想の空間づくりまで、誠心誠意サポートいたします。お客様の『困った』を『良かった』に変えることが、私たちの使命です。」
+                        </p>
+                        <div class="space-y-2">
+                            <p><strong>会社名：</strong> WJC株式会社</p>
+                            <p><strong>代表者：</strong> 王 而敏</p>
+                            <p><strong>所在地：</strong> 〒173-0027 東京都板橋区南町39-5</p>
+                        </div>
+                    </div>
+                    <div class="bg-gray-100 p-4 rounded-lg shadow-inner">
+                        <img src="https://images.unsplash.com/photo-1621905252507-b354bcadcabc?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Worker" class="rounded shadow-md">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-blue-50">
+        <div class="container mx-auto px-4">
+            <h2 id="service-h2" class="text-3xl font-bold text-center mb-16">事業内容 / 服务内容</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- S1 -->
+                <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-blue-500">
+                    <div class="text-blue-500 mb-4">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a2 2 0 00-1.96 1.414l-.722 2.166a1.5 1.5 0 01-1.908 1.097l-1.162-.387a2 2 0 01-1.132-2.524l.722-2.166a2 2 0 00-1.414-2.524l-2.166-.722a1.5 1.5 0 01-1.097-1.908l.387-1.162a2 2 0 012.524-1.132l2.166.722a2 2 0 002.524-1.414l.722-2.166a1.5 1.5 0 011.908-1.097l1.162.387a2 2 0 011.132 2.524l-.722 2.166a2 2 0 001.414 2.524l2.166.722a1.5 1.5 0 011.097 1.908l-.387 1.162a2 2 0 01-2.524 1.132l-2.166-.722a2 2 0 00-2.524 1.414l-.722 2.166a1.5 1.5 0 01-1.908 1.097l-1.162-.387a2 2 0 01-1.132-2.524l.722-2.166a2 2 0 00-1.414-2.524l-2.166-.722a1.5 1.5 0 01-1.097-1.908l.387-1.162a2 2 0 012.524-1.132l2.166.722a2 2 0 002.524-1.414l.722-2.166a1.5 1.5 0 011.908-1.097l1.162.387a2 2 0 011.132 2.524l-.722 2.166a2 2 0 001.414 2.524l2.166.722a1.5 1.5 0 011.097 1.908l-.387 1.162a2 2 0 01-2.524 1.132l-2.166-.722a2 2 0 00-2.524 1.414l-.722 2.166a1.5 1.5 0 01-1.908 1.097l-1.162-.387a2 2 0 01-1.132-2.524l.722-2.166a2 2 0 00-1.414-2.524l-2.166-.722a1.5 1.5 0 01-1.097-1.908l.387-1.162a2 2 0 012.524-1.132l2.166.722a2 2 0 002.524-1.414l.722-2.166a1.5 1.5 0 011.908-1.097l1.162.387a2 2 0 011.132 2.524l-.722 2.166a2 2 0 001.414 2.524l2.166.722a1.5 1.5 0 011.097 1.908l-.387 1.162a2 2 0 01-2.524 1.132l-2.166-.722"></path></svg>
+                    </div>
+                    <h3 id="s1-title" class="text-xl font-bold mb-4">水道設備工事</h3>
+                    <ul id="s1-list" class="text-sm text-gray-600 space-y-2">
+                        <li>・詰まり、水漏れ修理</li>
+                        <li>・蛇口の修理・交換</li>
+                        <li>・配管更新工事</li>
+                    </ul>
+                </div>
+                <!-- S2 -->
+                <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-green-500">
+                    <div class="text-green-500 mb-4">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    </div>
+                    <h3 id="s2-title" class="text-xl font-bold mb-4">リフォーム</h3>
+                    <ul id="s2-list" class="text-sm text-gray-600 space-y-2">
+                        <li>・水回り設備の交換</li>
+                        <li>・キッチン・浴室リノベ</li>
+                        <li>・内装リフォーム全般</li>
+                    </ul>
+                </div>
+                <!-- S3 -->
+                <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-indigo-500">
+                    <div class="text-indigo-500 mb-4">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                    </div>
+                    <h3 id="s3-title" class="text-xl font-bold mb-4">新築・土木工事</h3>
+                    <ul id="s3-list" class="text-sm text-gray-600 space-y-2">
+                        <li>・給排水衛生設備設計</li>
+                        <li>・土木工事全般</li>
+                        <li>・新築付随工事</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 id="contact-h2" class="text-3xl font-bold mb-10 text-blue-900">お問い合わせ / Contact</h2>
+            <div class="max-w-2xl mx-auto bg-gray-50 p-10 rounded-2xl border border-gray-200">
+                <div class="flex flex-col space-y-6 text-lg">
+                    <div>
+                        <p class="text-sm text-gray-500 uppercase tracking-widest mb-1">Telephone</p>
+                        <a href="tel:05088953806" class="text-3xl font-bold text-blue-600">050-8895-3806</a>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-500 uppercase tracking-widest mb-1">Fax</p>
+                        <span class="text-2xl font-bold text-gray-700">050-3383-2761</span>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-500 uppercase tracking-widest mb-1">Email</p>
+                        <a href="mailto:WJC20150421@gmail.com" class="text-xl text-blue-500 underline">WJC20150421@gmail.com</a>
+                    </div>
+                    <div class="pt-6 border-t">
+                        <p class="text-sm text-gray-500">東京都板橋区南町39-5</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-10">
+        <div class="container mx-auto px-4 text-center">
+            <p class="mb-4">&copy; 2026 WJC株式会社 (WJC Co., Ltd.) All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const content = {
+            jp: {
+                heroTitle: "板橋の暮らしに、安心と信頼の彩りを。<br>水回りのスペシャリスト WJC。",
+                heroSub: "板橋区南町から、迅速・丁寧に駆けつけます。",
+                heroTime: "受付時間：平日 09:00 - 18:00",
+                aboutH2: "私たちについて",
+                aboutText: "「私たちは、熟練の技術と地域密着のスピード対応で、水回りのトラブルから理想の空間づくりまで、誠心誠意サポートいたします。お客様の『困った』を『良かった』に変えることが、私たちの使命です。」",
+                serviceH2: "事業内容",
+                s1Title: "水道設備工事",
+                s1List: "<li>・詰まり、水漏れ修理</li><li>・蛇口の修理・交換</li><li>・配管更新工事</li>",
+                s2Title: "リフォーム",
+                s2List: "<li>・水回り設備の交換</li><li>・キッチン・浴室リノベ</li><li>・内装リフォーム全般</li>",
+                s3Title: "新築・土木工事",
+                s3List: "<li>・給排水衛生設備設計</li><li>・土木工事全般</li><li><li>・新築付随工事</li>"
+            },
+            cn: {
+                heroTitle: "为板桥的生活注入安心与信赖。<br>水务工程专家 WJC。",
+                heroSub: "从板桥区南町出发，为您提供迅速、细致的服务。",
+                heroTime: "受理时间：工作日 09:00 - 18:00",
+                aboutH2: "关于我们",
+                aboutText: "“我们凭借精湛的技术和植根社区的快速响应能力，从解决用水故障到打造理想居住空间，为您提供全方位的诚挚支持。将客户的‘烦恼’转化为‘满意’，正是我们的使命。”",
+                serviceH2: "服务内容",
+                s1Title: "水道设备工程",
+                s1List: "<li>・疏通堵塞、漏水维修</li><li>・水龙头维修与更换</li><li><li>・配管更新工程</li>",
+                s2Title: "室内翻新装修",
+                s2List: "<li>・水务设备更换</li><li>・厨房、浴室整体翻新</li><li><li>・各类室内装修业务</li>",
+                s3Title: "新建及土木工程",
+                s3List: "<li>・给排水卫生设备设计</li><li>・整体土木工程施工</li><li><li>・新建建筑配套工程</li>"
+            }
+        };
+
+        function changeLang(lang) {
+            document.getElementById('hero-title').innerHTML = content[lang].heroTitle;
+            document.getElementById('hero-sub').innerText = content[lang].heroSub;
+            document.getElementById('hero-time').innerText = content[lang].heroTime;
+            document.getElementById('about-h2').innerText = content[lang].aboutH2;
+            document.getElementById('about-text').innerText = content[lang].aboutText;
+            document.getElementById('service-h2').innerText = content[lang].serviceH2;
+            document.getElementById('s1-title').innerText = content[lang].s1Title;
+            document.getElementById('s1-list').innerHTML = content[lang].s1List;
+            document.getElementById('s2-title').innerText = content[lang].s2Title;
+            document.getElementById('s2-list').innerHTML = content[lang].s2List;
+            document.getElementById('s3-title').innerText = content[lang].s3Title;
+            document.getElementById('s3-list').innerHTML = content[lang].s3List;
+        }
+    </script>
+</body>
+</html>
